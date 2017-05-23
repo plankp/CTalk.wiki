@@ -7,12 +7,19 @@ Multi-lined comments are nested. They start with `#{` and end with `}`. The nest
 # Type
 
 CTalk supports these types are primitives:
-* `char`
-* `int`
-* `bool`
-* `double`
 
-(more coming)
+| Type name     | Unsigned?            | Signed?            | Imaginary?              | Complex?              |
+|---------------|----------------------|--------------------|-------------------------|-----------------------|
+| `bool`        |                      |                    |                         |                       |
+| `size_t`      |                      |                    |                         |                       |
+| `char`        | `unsigned char`      | `signed char`      |                         |                       |
+| `short`       | `unsigned short`     | `signed short`     |                         |                       |
+| `int`         | `unsigned int`       | `signed int`       |                         |                       |
+| `long`        | `unsigned long`      | `signed long`      |                         |                       |
+| `long long`   | `unsigned long long` | `signed long long` |                         |                       |
+| `float`       |                      |                    | `imaginary float`       | `complex float`       |
+| `double`      |                      |                    | `imaginary double`      | `complex double`      |
+| `long double` |                      |                    | `imaginary long double` | `complex long double` |
 
 Pointer to a type is written as `[type]`.
 Bounded arrays are written as `[bound, bound... type]`.

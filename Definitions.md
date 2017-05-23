@@ -12,6 +12,7 @@ CTalk supports these types are primitives:
 |---------------|----------------------|--------------------|-------------------------|-----------------------|
 | `bool`        |                      |                    |                         |                       |
 | `size_t`      |                      |                    |                         |                       |
+| `any_t`       |                      |                    |                         |                       |
 | `char`        | `unsigned char`      | `signed char`      |                         |                       |
 | `short`       | `unsigned short`     | `signed short`     |                         |                       |
 | `int`         | `unsigned int`       | `signed int`       |                         |                       |
@@ -20,6 +21,8 @@ CTalk supports these types are primitives:
 | `float`       |                      |                    | `imaginary float`       | `complex float`       |
 | `double`      |                      |                    | `imaginary double`      | `complex double`      |
 | `long double` |                      |                    | `imaginary long double` | `complex long double` |
+
+`any_t` is the equivalent of a generic pointer `void *` in C.
 
 Pointer to a type is written as `[type]`.
 Bounded arrays are written as `[bound, bound... type]`.

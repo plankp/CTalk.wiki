@@ -28,3 +28,22 @@ Operators in CTalk are slightly different from their equivalent in C.
 
 * Array subscript `e1[e2]` is replaced by `[e1 e2]`.
 * Indirection `*e` is replaced by `[e]`.
+
+# Function calls
+
+In CTalk, the `()` syntax means to call a function that takes no parameters.
+Calling is similar to Smalltalk in which the parameter names are required, resulting in super long names.
+In CTalk, it is possible to overload functions due to this. As long as it has different parameter names,
+it is considered a different function.
+
+Consider calling a function with the signature of `foo::f ()`
+
+```
+foo::f ()
+```
+
+Consider calling a function with the signature of `foo::f a:int, b:int, ...`
+
+```
+foo::f a:0 b:1, "A", "B", "C"
+```

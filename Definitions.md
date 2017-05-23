@@ -1,8 +1,7 @@
 # Comments
 
 Single lined comments start with `#`.
-Multi-lined comments are nested. They start with `#{` and end with `}`. The nesting, however, happens on characters
-`{` and `}`.
+Multi-lined comments are nested. They start with `#{` and end with `}`.
 
 # Type
 

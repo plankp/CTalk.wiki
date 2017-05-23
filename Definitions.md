@@ -30,11 +30,14 @@ A definition like `a, b, c : int` is expanded into `int a; int b; int c;`.
 
 # Functions
 
-Scheme: `function <name> : <return type> <parameters> <statements> end`
+Scheme:
+`function <name> : <return type> () <statements> end`
+`function <name> : <return type> <parameters> <statements> end`
+`function <name> : <return type> <parameters>, ... <statements> end`
 
 A void returning function can be written as either `function f : void` or `function f`.
 The `<parameters>` field is never omitted, and that, to write a function that takes no parameters,
-it is detonated by `()`.
+it is detonated by `()`. By doing so, the function cannot be variadic (trailing ellipsis).
 
 For example: The main method
 

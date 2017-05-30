@@ -9,35 +9,35 @@ Mangling scheme: `_T<name>`
 
 Primitives are not mangled.
 
-Mangling scheme (for non-primitives): `_C<nsDepth + 1>(<nsFragment><nsFragment's length>)*<name><name's length>`
+Mangling scheme (for non-primitives): `_C(<nsFragment's length><nsFragment>)*<name's length><name>`
 
 For example:
 
 ```
 module ext::coord
     struct Vector3f
-        # => _C3ext3coord5Vector3f8
+        # => _C3ext5coord8Vector3f
     end;
 end;
 ```
 
 # Function and Macros
 
-Mangling scheme: `_C<nsDepth>(<nsFragment><nsFragment's length>)*<name>(_<paramName>)*`
+Mangling scheme: `_C(<nsFragment's length><nsFragment>)*<name's length><name>(_<paramName>)*`
 
 For example:
 
 ```
 module hello
     export function copy src: [int], dest: [int]
-        # => _C1hello5copy_src_dest
+        # => _C5hello4copy_src_dest
     end;
     export function no_param
-        # => _C1hello5no_param
+        # => _C5hello8no_param
     end;
 end;
 ```
 
 # Parameters and Local variables
 
-There is no requirement, this implementation uses `_C0<name>`.
+Mangling scheme: `_C<name's length><name>`

@@ -23,17 +23,22 @@ end;
 
 # Function and Macros
 
-Mangling scheme: `_C(<nsFragment's length><nsFragment>)*<name's length><name>(_<paramName>)*`
+Mangling scheme:
+
+```
+_C(<nsFragment's length><nsFragment>)*<name's length><name>_v
+_C(<nsFragment's length><nsFragment>)*<name's length><name>(_<paramName's length><paramName>)+
+```
 
 For example:
 
 ```
 module hello
     export function copy src: [int], dest: [int]
-        # => _C5hello4copy_src_dest
+        # => _C5hello4copy_3src_4dest
     end;
     export function no_param
-        # => _C5hello8no_param
+        # => _C5hello8no_param_v
     end;
 end;
 ```
